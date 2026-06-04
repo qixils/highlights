@@ -10,7 +10,7 @@ importers:
     dependencies:
       '@photonjs/hono':
         specifier: ^0.1.12
-        version: 0.1.12(hono@4.12.12)(srvx@0.9.8)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0))
+        version: 0.1.12(hono@4.12.21)(srvx@0.9.8)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0))
       '@tailwindcss/vite':
         specifier: ^4.2.2
         version: 4.2.2(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0))
@@ -18,8 +18,8 @@ importers:
         specifier: ^5.96.2
         version: 5.96.2(react@19.2.4)
       hono:
-        specifier: ^4.12.8
-        version: 4.12.12
+        specifier: ^4.12.21
+        version: 4.12.21
       react:
         specifier: ^19.2.4
         version: 19.2.4
@@ -34,7 +34,7 @@ importers:
         version: 0.4.256(react-streaming@0.4.17(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0))
       vike-photon:
         specifier: ^0.1.24
-        version: 0.1.26(@emnapi/core@1.9.2)(@emnapi/runtime@1.9.2)(@photonjs/core@0.1.22(hono@4.12.12)(srvx@0.9.8)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0)))(@photonjs/runtime@0.1.16(@emnapi/core@1.9.2)(@emnapi/runtime@1.9.2)(hono@4.12.12)(rollup@4.60.1)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0)))(hono@4.12.12)(rollup@4.60.1)(srvx@0.9.8)(vike@0.4.256(react-streaming@0.4.17(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0)))(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0))
+        version: 0.1.26(@emnapi/core@1.9.2)(@emnapi/runtime@1.9.2)(@photonjs/core@0.1.22(hono@4.12.21)(srvx@0.9.8)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0)))(@photonjs/runtime@0.1.16(@emnapi/core@1.9.2)(@emnapi/runtime@1.9.2)(hono@4.12.21)(rollup@4.60.1)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0)))(hono@4.12.21)(rollup@4.60.1)(srvx@0.9.8)(vike@0.4.256(react-streaming@0.4.17(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0)))(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0))
       vike-react:
         specifier: ^0.6.21
         version: 0.6.21(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(vike@0.4.256(react-streaming@0.4.17(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0)))
@@ -544,11 +544,14 @@ packages:
       vite:
         optional: true
 
-  '@photonjs/srvx@0.1.12':
-    resolution: {integrity: sha512-UT/ukFPdmLsEm6Z5kKIl2DXhayxP0braPBcKRZ4bE1l2sFpN67/54JlZXyFgS/Qdmuo3Hpn94sDIX9uoEBVlGQ==}
+  '@photonjs/srvx@0.1.13':
+    resolution: {integrity: sha512-Aocc3aMRKooiOSauW4f8XzmzT4h4KFytCFNYK0J77RkhHheukdb64uB/yn/dL2RiN6KLJBV8Z6WRmOJ+02Lz/A==}
     peerDependencies:
+      srvx: '>=0.9.8'
       vite: '>=7.1'
     peerDependenciesMeta:
+      srvx:
+        optional: true
       vite:
         optional: true
 
@@ -654,6 +657,15 @@ packages:
 
   '@rollup/pluginutils@5.3.0':
     resolution: {integrity: sha512-5EdhGZtnu3V88ces7s53hhfK5KSASnJZv8Lulpc04cWO3REESroJXg73DFsOmgbU2BhwV0E20bu2IDZb3VKW4Q==}
+    engines: {node: '>=14.0.0'}
+    peerDependencies:
+      rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0
+    peerDependenciesMeta:
+      rollup:
+        optional: true
+
+  '@rollup/pluginutils@5.4.0':
+    resolution: {integrity: sha512-MfPp06CjRLfXQ3wY0R8vJDYBy/MvVcc9OulEfR0B8Iv9ko+GCNaRZ+EpJYFl27LhKsZK0o420sYCRHCjfCgeUg==}
     engines: {node: '>=14.0.0'}
     peerDependencies:
       rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0
@@ -919,6 +931,9 @@ packages:
   '@types/estree@1.0.8':
     resolution: {integrity: sha512-dWHzHa2WqEXI/O1E9OjrocMTKJl2mSrEolh1Iomrv6U+JuNwaHXsXx9bLu5gG7BUWFIN0skIQJQ/L1rIex4X6w==}
 
+  '@types/estree@1.0.9':
+    resolution: {integrity: sha512-GhdPgy1el4/ImP05X05Uw4cw2/M93BCUmnEvWZNStlCzEKME4Fkk+YpoA5OiHNQmoS7Cafb8Xa3Pya8m1Qrzeg==}
+
   '@types/node@20.19.39':
     resolution: {integrity: sha512-orrrD74MBUyK8jOAD/r0+lfa1I2MO6I+vAkmAWzMYbCcgrN4lCrmK52gRFQq/JRxfYPfonkr4b0jcY7Olqdqbw==}
 
@@ -979,6 +994,9 @@ packages:
 
   '@universal-middleware/sirv@0.1.25':
     resolution: {integrity: sha512-yjOJE/PmEFfTPYOpwXzZyGnDRZOvDphMrsNLaNkdNVlCBFnTLEGIJP9WnsOKNr65iyqFkMXzXvmyZd65RlN8yg==}
+
+  '@universal-middleware/sirv@0.1.26':
+    resolution: {integrity: sha512-NkcW13KnqMGLUarrvZq6p2H0x9ux50cVldrmqhI/o70NLeLaEaKA9zg1q6sJed0dsZ6gZr4JcJfB3Zfs90yuGg==}
 
   '@universal-middleware/srvx@0.1.3':
     resolution: {integrity: sha512-R45DiS878ez4xxP6Q9lSWK96RfjQ9OiDpgXLLwp2IQTf4W9d4Mx12NKPegyIPJG6ucGDJx+KWnq84tOtXRK8nQ==}
@@ -1051,8 +1069,8 @@ packages:
   bindings@1.5.0:
     resolution: {integrity: sha512-p2q/t/mhvuOj/UeLlV6566GD/guowlr0hHxClI0W9m7MWYkL1F0hLo+0Aexs9HSPCtR1SXQ0TD3MMKrXZajbiQ==}
 
-  brace-expansion@2.0.3:
-    resolution: {integrity: sha512-MCV/fYJEbqx68aE58kv2cA/kiky1G8vux3OR6/jbS+jIMe/6fJWa0DTzJU7dqijOWYwHi1t29FlfYI9uytqlpA==}
+  brace-expansion@2.1.1:
+    resolution: {integrity: sha512-WR1cURNjuvBLMZBMbqM0UoE+WAfdUcEV1ccD8PVBVOI+Z3ND4+SZbN8RsfT2bMuG1qwz5RFvPukSZm5fF2D5eA==}
 
   brace-expansion@5.0.5:
     resolution: {integrity: sha512-VZznLgtwhn+Mact9tfiwx64fA9erHH/MCXEUfB/0bX/6Fz6ny5EGTXYltMocqg4xFAQZtnO3DHWWXi8RiuN7cQ==}
@@ -1193,8 +1211,8 @@ packages:
   graceful-fs@4.2.11:
     resolution: {integrity: sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==}
 
-  hono@4.12.12:
-    resolution: {integrity: sha512-p1JfQMKaceuCbpJKAPKVqyqviZdS0eUxH9v82oWo1kb9xjQ5wA6iP3FNVAPDFlz5/p7d45lO+BpSk1tuSZMF4Q==}
+  hono@4.12.21:
+    resolution: {integrity: sha512-uV63apnb0kyPtAUwoWgaGh9HyIFcv8lgmzPZSiTBQAFOFGIzka5EZ1dZocmGnn0XdX0+XTqJ6Tqv7selMuGLRQ==}
     engines: {node: '>=16.9.0'}
 
   https-proxy-agent@7.0.6:
@@ -2022,13 +2040,13 @@ snapshots:
 
   '@oxc-project/types@0.98.0': {}
 
-  '@photonjs/core@0.1.22(hono@4.12.12)(srvx@0.9.8)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0))':
+  '@photonjs/core@0.1.22(hono@4.12.21)(srvx@0.9.8)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0))':
     dependencies:
       '@brillout/vite-plugin-server-entry': 0.7.18
-      '@universal-middleware/cloudflare': 0.4.12(hono@4.12.12)(srvx@0.9.8)
+      '@universal-middleware/cloudflare': 0.4.12(hono@4.12.21)(srvx@0.9.8)
       '@universal-middleware/compress': 0.2.35
-      '@universal-middleware/core': 0.4.17(hono@4.12.12)(srvx@0.9.8)
-      '@universal-middleware/express': 0.4.26(hono@4.12.12)(srvx@0.9.8)
+      '@universal-middleware/core': 0.4.17(hono@4.12.21)(srvx@0.9.8)
+      '@universal-middleware/express': 0.4.26(hono@4.12.21)(srvx@0.9.8)
       '@universal-middleware/sirv': 0.1.25
       estree-walker: 3.0.3
       ts-deepmerge: 7.0.3
@@ -2046,10 +2064,10 @@ snapshots:
       - hono
       - srvx
 
-  '@photonjs/hono@0.1.12(hono@4.12.12)(srvx@0.9.8)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0))':
+  '@photonjs/hono@0.1.12(hono@4.12.21)(srvx@0.9.8)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0))':
     dependencies:
-      '@photonjs/core': 0.1.22(hono@4.12.12)(srvx@0.9.8)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0))
-      '@universal-middleware/hono': 0.4.21(hono@4.12.12)(srvx@0.9.8)
+      '@photonjs/core': 0.1.22(hono@4.12.21)(srvx@0.9.8)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0))
+      '@universal-middleware/hono': 0.4.21(hono@4.12.21)(srvx@0.9.8)
     optionalDependencies:
       vite: 7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0)
     transitivePeerDependencies:
@@ -2063,12 +2081,12 @@ snapshots:
       - hono
       - srvx
 
-  '@photonjs/runtime@0.1.16(@emnapi/core@1.9.2)(@emnapi/runtime@1.9.2)(hono@4.12.12)(rollup@4.60.1)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0))':
+  '@photonjs/runtime@0.1.16(@emnapi/core@1.9.2)(@emnapi/runtime@1.9.2)(hono@4.12.21)(rollup@4.60.1)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0))':
     dependencies:
-      '@photonjs/core': 0.1.22(hono@4.12.12)(srvx@0.9.8)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0))
-      '@photonjs/srvx': 0.1.12(hono@4.12.12)(srvx@0.9.8)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0))
-      '@universal-middleware/core': 0.4.17(hono@4.12.12)(srvx@0.9.8)
-      '@universal-middleware/sirv': 0.1.25
+      '@photonjs/core': 0.1.22(hono@4.12.21)(srvx@0.9.8)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0))
+      '@photonjs/srvx': 0.1.13(hono@4.12.21)(srvx@0.9.8)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0))
+      '@universal-middleware/core': 0.4.17(hono@4.12.21)(srvx@0.9.8)
+      '@universal-middleware/sirv': 0.1.26
       srvx: 0.9.8
       standaloner: 0.1.11(@emnapi/core@1.9.2)(@emnapi/runtime@1.9.2)(rollup@4.60.1)
     optionalDependencies:
@@ -2088,11 +2106,12 @@ snapshots:
       - rollup
       - supports-color
 
-  '@photonjs/srvx@0.1.12(hono@4.12.12)(srvx@0.9.8)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0))':
+  '@photonjs/srvx@0.1.13(hono@4.12.21)(srvx@0.9.8)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0))':
     dependencies:
-      '@photonjs/core': 0.1.22(hono@4.12.12)(srvx@0.9.8)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0))
-      '@universal-middleware/srvx': 0.1.3(hono@4.12.12)(srvx@0.9.8)
+      '@photonjs/core': 0.1.22(hono@4.12.21)(srvx@0.9.8)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0))
+      '@universal-middleware/srvx': 0.1.3(hono@4.12.21)(srvx@0.9.8)
     optionalDependencies:
+      srvx: 0.9.8
       vite: 7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0)
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
@@ -2103,7 +2122,6 @@ snapshots:
       - fastify
       - h3
       - hono
-      - srvx
 
   '@pkgjs/parseargs@0.11.0':
     optional: true
@@ -2164,6 +2182,14 @@ snapshots:
   '@rollup/pluginutils@5.3.0(rollup@4.60.1)':
     dependencies:
       '@types/estree': 1.0.8
+      estree-walker: 2.0.2
+      picomatch: 4.0.4
+    optionalDependencies:
+      rollup: 4.60.1
+
+  '@rollup/pluginutils@5.4.0(rollup@4.60.1)':
+    dependencies:
+      '@types/estree': 1.0.9
       estree-walker: 2.0.2
       picomatch: 4.0.4
     optionalDependencies:
@@ -2347,6 +2373,8 @@ snapshots:
 
   '@types/estree@1.0.8': {}
 
+  '@types/estree@1.0.9': {}
+
   '@types/node@20.19.39':
     dependencies:
       undici-types: 6.21.0
@@ -2359,9 +2387,9 @@ snapshots:
     dependencies:
       csstype: 3.2.3
 
-  '@universal-middleware/cloudflare@0.4.12(hono@4.12.12)(srvx@0.9.8)':
+  '@universal-middleware/cloudflare@0.4.12(hono@4.12.21)(srvx@0.9.8)':
     dependencies:
-      '@universal-middleware/core': 0.4.17(hono@4.12.12)(srvx@0.9.8)
+      '@universal-middleware/core': 0.4.17(hono@4.12.21)(srvx@0.9.8)
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
       - '@hattip/core'
@@ -2375,18 +2403,18 @@ snapshots:
 
   '@universal-middleware/compress@0.2.35': {}
 
-  '@universal-middleware/core@0.4.17(hono@4.12.12)(srvx@0.9.8)':
+  '@universal-middleware/core@0.4.17(hono@4.12.21)(srvx@0.9.8)':
     dependencies:
       regexparam: 3.0.0
       tough-cookie: 6.0.1
     optionalDependencies:
-      hono: 4.12.12
+      hono: 4.12.21
       srvx: 0.9.8
 
-  '@universal-middleware/express@0.4.26(hono@4.12.12)(srvx@0.9.8)':
+  '@universal-middleware/express@0.4.26(hono@4.12.21)(srvx@0.9.8)':
     dependencies:
-      '@universal-middleware/core': 0.4.17(hono@4.12.12)(srvx@0.9.8)
-      '@universal-middleware/node': 0.1.0(hono@4.12.12)(srvx@0.9.8)
+      '@universal-middleware/core': 0.4.17(hono@4.12.21)(srvx@0.9.8)
+      '@universal-middleware/node': 0.1.0(hono@4.12.21)(srvx@0.9.8)
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
       - '@hattip/core'
@@ -2398,9 +2426,9 @@ snapshots:
       - hono
       - srvx
 
-  '@universal-middleware/hono@0.4.21(hono@4.12.12)(srvx@0.9.8)':
+  '@universal-middleware/hono@0.4.21(hono@4.12.21)(srvx@0.9.8)':
     dependencies:
-      '@universal-middleware/core': 0.4.17(hono@4.12.12)(srvx@0.9.8)
+      '@universal-middleware/core': 0.4.17(hono@4.12.21)(srvx@0.9.8)
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
       - '@hattip/core'
@@ -2412,9 +2440,9 @@ snapshots:
       - hono
       - srvx
 
-  '@universal-middleware/node@0.1.0(hono@4.12.12)(srvx@0.9.8)':
+  '@universal-middleware/node@0.1.0(hono@4.12.21)(srvx@0.9.8)':
     dependencies:
-      '@universal-middleware/core': 0.4.17(hono@4.12.12)(srvx@0.9.8)
+      '@universal-middleware/core': 0.4.17(hono@4.12.21)(srvx@0.9.8)
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
       - '@hattip/core'
@@ -2431,9 +2459,14 @@ snapshots:
       mrmime: 2.0.1
       totalist: 3.0.1
 
-  '@universal-middleware/srvx@0.1.3(hono@4.12.12)(srvx@0.9.8)':
+  '@universal-middleware/sirv@0.1.26':
     dependencies:
-      '@universal-middleware/core': 0.4.17(hono@4.12.12)(srvx@0.9.8)
+      mrmime: 2.0.1
+      totalist: 3.0.1
+
+  '@universal-middleware/srvx@0.1.3(hono@4.12.21)(srvx@0.9.8)':
+    dependencies:
+      '@universal-middleware/core': 0.4.17(hono@4.12.21)(srvx@0.9.8)
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
       - '@hattip/core'
@@ -2448,7 +2481,7 @@ snapshots:
   '@vercel/nft@0.30.4(rollup@4.60.1)':
     dependencies:
       '@mapbox/node-pre-gyp': 2.0.3
-      '@rollup/pluginutils': 5.3.0(rollup@4.60.1)
+      '@rollup/pluginutils': 5.4.0(rollup@4.60.1)
       acorn: 8.16.0
       acorn-import-attributes: 1.9.5(acorn@8.16.0)
       async-sema: 3.1.1
@@ -2527,7 +2560,7 @@ snapshots:
     dependencies:
       file-uri-to-path: 1.0.0
 
-  brace-expansion@2.0.3:
+  brace-expansion@2.1.1:
     dependencies:
       balanced-match: 1.0.2
 
@@ -2693,7 +2726,7 @@ snapshots:
 
   graceful-fs@4.2.11: {}
 
-  hono@4.12.12: {}
+  hono@4.12.21: {}
 
   https-proxy-agent@7.0.6:
     dependencies:
@@ -2789,7 +2822,7 @@ snapshots:
 
   minimatch@9.0.9:
     dependencies:
-      brace-expansion: 2.0.3
+      brace-expansion: 2.1.1
 
   minipass@7.1.3: {}
 
@@ -3053,14 +3086,14 @@ snapshots:
       escalade: 3.2.0
       picocolors: 1.1.1
 
-  vike-photon@0.1.26(@emnapi/core@1.9.2)(@emnapi/runtime@1.9.2)(@photonjs/core@0.1.22(hono@4.12.12)(srvx@0.9.8)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0)))(@photonjs/runtime@0.1.16(@emnapi/core@1.9.2)(@emnapi/runtime@1.9.2)(hono@4.12.12)(rollup@4.60.1)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0)))(hono@4.12.12)(rollup@4.60.1)(srvx@0.9.8)(vike@0.4.256(react-streaming@0.4.17(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0)))(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0)):
+  vike-photon@0.1.26(@emnapi/core@1.9.2)(@emnapi/runtime@1.9.2)(@photonjs/core@0.1.22(hono@4.12.21)(srvx@0.9.8)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0)))(@photonjs/runtime@0.1.16(@emnapi/core@1.9.2)(@emnapi/runtime@1.9.2)(hono@4.12.21)(rollup@4.60.1)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0)))(hono@4.12.21)(rollup@4.60.1)(srvx@0.9.8)(vike@0.4.256(react-streaming@0.4.17(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0)))(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0)):
     dependencies:
       '@brillout/picocolors': 1.0.30
       '@brillout/vite-plugin-server-entry': 0.7.18
-      '@photonjs/core': 0.1.22(hono@4.12.12)(srvx@0.9.8)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0))
-      '@photonjs/runtime': 0.1.16(@emnapi/core@1.9.2)(@emnapi/runtime@1.9.2)(hono@4.12.12)(rollup@4.60.1)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0))
+      '@photonjs/core': 0.1.22(hono@4.12.21)(srvx@0.9.8)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0))
+      '@photonjs/runtime': 0.1.16(@emnapi/core@1.9.2)(@emnapi/runtime@1.9.2)(hono@4.12.21)(rollup@4.60.1)(vite@7.3.2(@types/node@20.19.39)(jiti@2.6.1)(lightningcss@1.32.0))
       '@universal-middleware/compress': 0.2.35
-      '@universal-middleware/core': 0.4.17(hono@4.12.12)(srvx@0.9.8)
+      '@universal-middleware/core': 0.4.17(hono@4.12.21)(srvx@0.9.8)
       '@universal-middleware/sirv': 0.1.25
       pkg-types: 2.3.0
       standaloner: 0.2.2(@emnapi/core@1.9.2)(@emnapi/runtime@1.9.2)(rollup@4.60.1)
